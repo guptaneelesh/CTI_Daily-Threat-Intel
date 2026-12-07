@@ -1,21 +1,19 @@
 {
-  "generated_at": "2026-12-06T23:56:50.971052+00:00",
+  "generated_at": "2026-12-07T07:03:52.857024+00:00",
   "lookback_hours": 72,
   "totals": {
-    "all": 63,
-    "critical": 2,
-    "high": 4,
-    "medium": 3,
+    "all": 60,
+    "critical": 0,
+    "high": 2,
+    "medium": 4,
     "low": 54,
-    "actively_exploited": 8,
-    "with_cves": 8
+    "actively_exploited": 4,
+    "with_cves": 6
   },
   "sources_used": [
     "BleepingComputer",
     "CISA Alerts",
-    "CISA KEV",
     "Check Point Research",
-    "CrowdStrike Blog",
     "Dark Reading",
     "GBHackers",
     "SecurityWeek",
@@ -24,94 +22,41 @@
   ],
   "items": [
     {
-      "id": "18aa9f35771f0176",
-      "title": "CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability (Ping Identity PingIDM)",
-      "summary": "CISA KEV — actively exploited. Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (due 2026-12-07).",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-      "source": "CISA KEV",
-      "source_trust": 5,
-      "category": "vuln",
-      "published": "2026-12-04T00:00:00+00:00",
-      "published_ts": 1796342400.0,
+      "id": "83b74f4bc29f7cd4",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "source": "The Hacker News",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-07T06:16:21+00:00",
+      "published_ts": 1796624181.0,
       "cves": [
-        "CVE-2026-80325"
+        "CVE-2026-145693"
       ],
       "sectors": [
         "Energy Resources & Industrials",
-        "Government & Public Services",
         "Technology, Media & Telecom"
       ],
       "regions": [
-        "North America"
+        "Global"
       ],
-      "products": [],
+      "products": [
+        "Exchange",
+        "Outlook"
+      ],
       "actively_exploited": true,
       "cvss": null,
-      "priority_score": 75,
-      "priority_label": "Critical",
+      "priority_score": 60,
+      "priority_label": "High",
       "related_sources": [
         {
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-          "published": "2026-12-05T05:51:09+00:00"
+          "source": "GBHackers",
+          "url": "https://gbhackers.com/microsoft-exchange-server-zero-day-2/",
+          "title": "Microsoft Exchange Server Zero-Day Allows Hackers to Run Malicious Scripts in Browsers",
+          "published": "2026-12-07T04:58:54+00:00"
         }
       ]
-    },
-    {
-      "id": "235c7b54ca5ecefa",
-      "title": "CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability (Microsoft Azure API Management (APIM))",
-      "summary": "CISA KEV — actively exploited. Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (due 2026-12-07).",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-      "source": "CISA KEV",
-      "source_trust": 5,
-      "category": "vuln",
-      "published": "2026-12-04T00:00:00+00:00",
-      "published_ts": 1796342400.0,
-      "cves": [
-        "CVE-2026-139934"
-      ],
-      "sectors": [
-        "Energy Resources & Industrials",
-        "Government & Public Services",
-        "Technology, Media & Telecom"
-      ],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [],
-      "actively_exploited": true,
-      "cvss": null,
-      "priority_score": 75,
-      "priority_label": "Critical",
-      "related_sources": []
-    },
-    {
-      "id": "5daa50a0d52ebe6c",
-      "title": "CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability (Ping Identity PingIDM)",
-      "summary": "CISA KEV — actively exploited. Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (due 2026-12-07).",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
-      "source": "CISA KEV",
-      "source_trust": 5,
-      "category": "vuln",
-      "published": "2026-12-04T00:00:00+00:00",
-      "published_ts": 1796342400.0,
-      "cves": [
-        "CVE-2026-80326"
-      ],
-      "sectors": [
-        "Energy Resources & Industrials",
-        "Government & Public Services"
-      ],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [],
-      "actively_exploited": true,
-      "cvss": null,
-      "priority_score": 70,
-      "priority_label": "High",
-      "related_sources": []
     },
     {
       "id": "3b7b2d126c236eaa",
@@ -137,56 +82,6 @@
       "actively_exploited": true,
       "cvss": null,
       "priority_score": 60,
-      "priority_label": "High",
-      "related_sources": []
-    },
-    {
-      "id": "e6ec2b9d01a9e845",
-      "title": "Hackers Hijack IT Management Servers Used to Control Customers’ Computers",
-      "summary": "Threat actors are exploiting a public proof-of-concept for N-able N-central. The flaw, tracked as CVE-2026-90436, gives them root on servers that manage every customer endpoint behind a managed service provider. Researchers at huntback say attacks hit their decoys on most days from 12 November to 2 December. By 12:50 UTC, a Monero mining pool listed [&#8230;] The post Hackers Hijack IT Management Servers Used to Control Customers&#8217; Computers appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/it-management-servers-hijacked/",
-      "source": "GBHackers",
-      "source_trust": 3,
-      "category": "mixed",
-      "published": "2026-12-04T12:45:56+00:00",
-      "published_ts": 1796388356.0,
-      "cves": [
-        "CVE-2026-90436"
-      ],
-      "sectors": [
-        "Energy Resources & Industrials"
-      ],
-      "regions": [
-        "Global"
-      ],
-      "products": [],
-      "actively_exploited": true,
-      "cvss": null,
-      "priority_score": 50,
-      "priority_label": "High",
-      "related_sources": []
-    },
-    {
-      "id": "ea0c8bb50b77c459",
-      "title": "OpenMage Magento Zero-Day Vulnerability Actively Exploited to Deploy Web Shells on Online Stores",
-      "summary": "OpenMage maintainers have patched a zero-day vulnerability in the platform’s legacy product media API after attackers used it to install a web shell on an online store running OpenMage LTS 20.19.1. The flaw affects the community-maintained fork of Magento 1, not the Magento 2 products covered by the separate StyleSmuggler vulnerability. The disclosure describes one [&#8230;] The post OpenMage Magento Zero-Day Vulnerability Actively Exploited to Deploy Web Shells on Online Stores appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/openmage-magento-zero-day-vulnerability/",
-      "source": "GBHackers",
-      "source_trust": 3,
-      "category": "mixed",
-      "published": "2026-12-04T12:36:27+00:00",
-      "published_ts": 1796387787.0,
-      "cves": [],
-      "sectors": [
-        "Energy Resources & Industrials"
-      ],
-      "regions": [
-        "Global"
-      ],
-      "products": [],
-      "actively_exploited": true,
-      "cvss": null,
-      "priority_score": 50,
       "priority_label": "High",
       "related_sources": []
     },
@@ -241,6 +136,33 @@
       "related_sources": []
     },
     {
+      "id": "d28a1953838beb6b",
+      "title": "Fake Adobe Update Emails Trick Users Into Giving Hackers Full Access to Their Computers",
+      "summary": "Fake software update lures that install malware have risen more than fivefold from 2025 to 2026. Adobe is the most spoofed brand. The &#8220;update&#8221; is a legitimate remote access tool that attackers abuse as a remote access trojan. Among campaigns that spoof a brand, Adobe accounts for 57%. Zoom and Microsoft each account for 10%, [&#8230;] The post Fake Adobe Update Emails Trick Users Into Giving Hackers Full Access to Their Computers appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/fake-adobe-update-emails/",
+      "source": "GBHackers",
+      "source_trust": 3,
+      "category": "mixed",
+      "published": "2026-12-07T05:09:44+00:00",
+      "published_ts": 1796620184.0,
+      "cves": [],
+      "sectors": [
+        "Energy Resources & Industrials",
+        "Technology, Media & Telecom"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "products": [
+        "Zoom"
+      ],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 25,
+      "priority_label": "Medium",
+      "related_sources": []
+    },
+    {
       "id": "78bd5e283db8a49a",
       "title": "AWS Launches Open-Source Credential Daemon to Protect Cloud Credentials From AI Agent Attacks",
       "summary": "Amazon Web Services released AWS Credential Daemon (credsd) on December 4, 2026, to protect cloud credentials on developer workstations. Licensed under Apache 2.0, the daemon encrypts long-lived secrets at rest, refreshes sign-in sessions in the background, and issues short-lived AWS credentials on demand without returning the underlying secrets. AWS Command Line Interface integration is in [&#8230;] The post AWS Launches Open-Source Credential Daemon to Protect Cloud Credentials From AI Agent Attacks appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
@@ -270,6 +192,54 @@
       "related_sources": []
     },
     {
+      "id": "eba7f120889013e1",
+      "title": "OpenSSH Replaces Ed25519 With ECDSA P-384 as Default SSH Key Algorithm",
+      "summary": "OpenSSH developers changed the project’s development branch on December 3, 2026, so running ssh-keygen without options now creates an ECDSA key using the NIST P-384 curve. The upstream commit replaces Ed25519 as the default key type and increases the default ECDSA key size from 256 to 384 bits. The change has not shipped in a [&#8230;] The post OpenSSH Replaces Ed25519 With ECDSA P-384 as Default SSH Key Algorithm appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/openssh-replaces-ed25519-with-ecdsa-p-384/",
+      "source": "GBHackers",
+      "source_trust": 3,
+      "category": "mixed",
+      "published": "2026-12-07T05:13:30+00:00",
+      "published_ts": 1796620410.0,
+      "cves": [],
+      "sectors": [
+        "Energy Resources & Industrials"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 20,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "25320d603fe1384b",
+      "title": "AntiFox AI Attacks Allow Hackers to Access Cloud Secrets and Steal AWS Credentials",
+      "summary": "AntiFox, a self-hosted agentic penetration testing framework, to move from compromised web servers into AWS environments and steal secrets. In several recent intrusions, Alibaba Cloud systems hosting AntiFox interfaces were linked to confirmed malicious activity against internet-facing web services and the AWS accounts behind them. AntiFox is an open-source, Chinese-language agentic pentesting platform. In the [&#8230;] The post AntiFox AI Attacks Allow Hackers to Access Cloud Secrets and Steal AWS Credentials appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/antifox-ai-attacks/",
+      "source": "GBHackers",
+      "source_trust": 3,
+      "category": "mixed",
+      "published": "2026-12-07T04:50:16+00:00",
+      "published_ts": 1796619016.0,
+      "cves": [],
+      "sectors": [
+        "Technology, Media & Telecom"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 20,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
       "id": "6a12134e4a0099b9",
       "title": "FBI urges automated defenses against AI-powered cyberattacks",
       "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
@@ -285,6 +255,32 @@
       ],
       "regions": [
         "Global"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 20,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "ac5a68f62ca41434",
+      "title": "No Password to Steal: How Passkeys Are Changing Gaming Account Security",
+      "summary": "Gaming accounts can hold more value than many players realize. Depending on the platform, a single password could protect years of purchases and a library of games worth thousands of dollars. That’s not counting rare in-game items, payment card details, personal information and, in some cases, real-money balances. For cybercriminals, gaming accounts are a tempting [&#8230;] The post No Password to Steal: How Passkeys Are Changing Gaming Account Security appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/no-password-to-steal-how-passkeys-are-changing-gaming-account-security/",
+      "source": "GBHackers",
+      "source_trust": 3,
+      "category": "mixed",
+      "published": "2026-12-05T14:27:43+00:00",
+      "published_ts": 1796480863.0,
+      "cves": [],
+      "sectors": [
+        "Energy Resources & Industrials",
+        "Financial Services"
+      ],
+      "regions": [
+        "Global",
+        "North America"
       ],
       "products": [],
       "actively_exploited": false,
@@ -315,31 +311,6 @@
       "products": [
         "Chrome"
       ],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 20,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "db80a303485bb9b6",
-      "title": "Let’s Encrypt to Introduce Post-Quantum TLS Certificates in February 2027",
-      "summary": "Let’s Encrypt is accelerating development of post-quantum TLS certificates and aims to make them generally available in early February 2027. Josh Aas said the certificate authority is building the software and infrastructure to issue Merkle Tree Certificates using the ML-DSA digital signature algorithm. The launch window is a target, not a commitment. It depends on [&#8230;] The post Let&#8217;s Encrypt to Introduce Post-Quantum TLS Certificates in February 2027 appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/lets-encrypt-post-quantum-tls-certificates/",
-      "source": "GBHackers",
-      "source_trust": 3,
-      "category": "mixed",
-      "published": "2026-12-04T13:00:14+00:00",
-      "published_ts": 1796389214.0,
-      "cves": [],
-      "sectors": [
-        "Energy Resources & Industrials",
-        "Technology, Media & Telecom"
-      ],
-      "regions": [
-        "Global"
-      ],
-      "products": [],
       "actively_exploited": false,
       "cvss": null,
       "priority_score": 20,
@@ -496,58 +467,6 @@
       ],
       "products": [
         "Windows"
-      ],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 15,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "3fd8cdc0b0a05de9",
-      "title": "DoorDash Confirms Data Breach After Hackers Use AI Tools to Steal User Information",
-      "summary": "DoorDash has confirmed that attackers used automated AI tools to access user information in a data breach discovered in November 2026. DoorDash notified affected users in the United States, Canada, Australia, and New Zealand. The delivery company has not disclosed the number of people impacted or identified the attackers. DoorDash Data Breach In its security [&#8230;] The post DoorDash Confirms Data Breach After Hackers Use AI Tools to Steal User Information appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/doordash-confirms-data-breach-2/",
-      "source": "GBHackers",
-      "source_trust": 3,
-      "category": "mixed",
-      "published": "2026-12-04T12:45:21+00:00",
-      "published_ts": 1796388321.0,
-      "cves": [],
-      "sectors": [
-        "Energy Resources & Industrials"
-      ],
-      "regions": [
-        "Asia-Pacific",
-        "Global",
-        "North America"
-      ],
-      "products": [],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 15,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "5f6e68d940f03dac",
-      "title": "Google Chrome to Display Full-Page Security Warnings for Websites Using Older HTTPS Certificates",
-      "summary": "Google Chrome intends to stop trusting website certificates that link to a certification authority using an ECDSA P-256 key on March 15, 2027. The Chrome Security Team announced this change on December 3 and reported that it had reached out to the authorities using the affected keys. Once this policy is implemented, Chrome will display [&#8230;] The post Google Chrome to Display Full-Page Security Warnings for Websites Using Older HTTPS Certificates appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/google-chrome-to-display-warnings-older-https-certificates/",
-      "source": "GBHackers",
-      "source_trust": 3,
-      "category": "mixed",
-      "published": "2026-12-04T12:27:10+00:00",
-      "published_ts": 1796387230.0,
-      "cves": [],
-      "sectors": [
-        "Technology, Media & Telecom"
-      ],
-      "regions": [
-        "Global"
-      ],
-      "products": [
-        "Chrome"
       ],
       "actively_exploited": false,
       "cvss": null,
@@ -731,6 +650,33 @@
       "related_sources": []
     },
     {
+      "id": "ed937127fe984208",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "The Hacker News",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-05T05:51:09+00:00",
+      "published_ts": 1796449869.0,
+      "cves": [
+        "CVE-2026-80325"
+      ],
+      "sectors": [
+        "Government & Public Services",
+        "Technology, Media & Telecom"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 10,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
       "id": "8bd96ac2534c0b71",
       "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
       "summary": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.",
@@ -833,26 +779,28 @@
       "related_sources": []
     },
     {
-      "id": "7943b1c146cc508b",
-      "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
-      "summary": "",
-      "url": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
-      "source": "CrowdStrike Blog",
-      "source_trust": 5,
-      "category": "threat",
-      "published": "2026-12-04T06:00:00+00:00",
-      "published_ts": 1796364000.0,
-      "cves": [],
-      "sectors": [
-        "Government & Public Services"
+      "id": "0bdc5fb69f27be39",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "source": "The Hacker News",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-07T05:42:14+00:00",
+      "published_ts": 1796622134.0,
+      "cves": [
+        "CVE-2026-129817"
       ],
+      "sectors": [],
       "regions": [
-        "Unspecified"
+        "Asia-Pacific"
       ],
-      "products": [],
+      "products": [
+        "Apache"
+      ],
       "actively_exploited": false,
       "cvss": null,
-      "priority_score": 10,
+      "priority_score": 5,
       "priority_label": "Low",
       "related_sources": []
     },
@@ -1193,34 +1141,6 @@
         "Unspecified"
       ],
       "products": [],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 5,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "635d35cabb400a09",
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
-      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "source": "The Hacker News",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-04T04:19:14+00:00",
-      "published_ts": 1796357954.0,
-      "cves": [
-        "CVE-2026-87887"
-      ],
-      "sectors": [
-        "Government & Public Services"
-      ],
-      "regions": [
-        "North America"
-      ],
-      "products": [
-        "Linux"
-      ],
       "actively_exploited": false,
       "cvss": null,
       "priority_score": 5,
