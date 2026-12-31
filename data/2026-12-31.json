@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T05:09:11.024985+00:00",
+  "generated_at": "2026-12-31T13:56:05.299348+00:00",
   "lookback_hours": 72,
   "totals": {
     "all": 96,
-    "critical": 2,
+    "critical": 3,
     "high": 12,
-    "medium": 13,
-    "low": 69,
-    "actively_exploited": 21,
-    "with_cves": 21
+    "medium": 10,
+    "low": 71,
+    "actively_exploited": 20,
+    "with_cves": 18
   },
   "sources_used": [
     "BleepingComputer",
@@ -20,13 +20,49 @@
     "GBHackers",
     "Krebs on Security",
     "Microsoft Security Blog",
-    "Securelist (Kaspersky)",
     "SecurityWeek",
     "The Hacker News",
     "The Record",
     "Unit 42 (Palo Alto)"
   ],
   "items": [
+    {
+      "id": "8b0b2d222fa14c77",
+      "title": "CVE-2026-107101: Trellix HX Console Authentication Bypass by Spoofing Vulnerability (Trellix Trellix HX Console)",
+      "summary": "CISA KEV — actively exploited. Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (due 2027-01-02).",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+      "source": "CISA KEV",
+      "source_trust": 5,
+      "category": "vuln",
+      "published": "2026-12-30T00:00:00+00:00",
+      "published_ts": 1798588800.0,
+      "cves": [
+        "CVE-2026-107101"
+      ],
+      "sectors": [
+        "Energy Resources & Industrials",
+        "Government & Public Services",
+        "Technology, Media & Telecom"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "products": [
+        "VMware vCenter"
+      ],
+      "actively_exploited": true,
+      "cvss": null,
+      "priority_score": 75,
+      "priority_label": "Critical",
+      "related_sources": [
+        {
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+          "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+          "published": "2026-12-31T08:48:35+00:00"
+        }
+      ]
+    },
     {
       "id": "91d87875c0e6c79d",
       "title": "CVE-2026-149566: Broadcom VMware vCenter OS Command Injection Vulnerability (Broadcom VMware vCenter)",
@@ -55,7 +91,14 @@
       "cvss": null,
       "priority_score": 75,
       "priority_label": "Critical",
-      "related_sources": []
+      "related_sources": [
+        {
+          "source": "SecurityWeek",
+          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+          "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+          "published": "2026-12-31T10:30:44+00:00"
+        }
+      ]
     },
     {
       "id": "87f680e487c626a6",
@@ -131,33 +174,6 @@
       "published_ts": 1798588800.0,
       "cves": [
         "CVE-2026-13403"
-      ],
-      "sectors": [
-        "Energy Resources & Industrials",
-        "Government & Public Services"
-      ],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [],
-      "actively_exploited": true,
-      "cvss": null,
-      "priority_score": 70,
-      "priority_label": "High",
-      "related_sources": []
-    },
-    {
-      "id": "8b0b2d222fa14c77",
-      "title": "CVE-2026-107101: Trellix HX Console Authentication Bypass by Spoofing Vulnerability (Trellix Trellix HX Console)",
-      "summary": "CISA KEV — actively exploited. Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. (due 2027-01-02).",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
-      "source": "CISA KEV",
-      "source_trust": 5,
-      "category": "vuln",
-      "published": "2026-12-30T00:00:00+00:00",
-      "published_ts": 1798588800.0,
-      "cves": [
-        "CVE-2026-107101"
       ],
       "sectors": [
         "Energy Resources & Industrials",
@@ -363,26 +379,57 @@
       "related_sources": []
     },
     {
-      "id": "069ba38798cdc9c4",
-      "title": "Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely",
-      "summary": "Attackers chained up to four zero-day vulnerabilities to execute code remotely on internet-facing PaperCut Application Servers before fixes became available. PaperCut released NG and MF versions 26.0.8 and 25.0.15 on December 29, 2026, following a small number of targeted attacks. In its security bulletin, the company said it had not confirmed a subsequent wave and [&#8230;] The post Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/hackers-exploit-multiple-papercut-zero-day-vulnerabilities/",
+      "id": "50cd0853dc820d6e",
+      "title": "CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency added eight actively exploited vulnerabilities to its Known Exploited Vulnerabilities Catalog on December 30, 2026. The update covers four PaperCut flaws, three Trellix HX Console flaws, and one Broadcom VMware vCenter flaw. Federal civilian agencies face a January 2, 2027, remediation deadline for six entries and a January [&#8230;] The post CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/cisa-warns-vulnerabilities-in-vmware-trellix-and-papercut/",
       "source": "GBHackers",
       "source_trust": 3,
       "category": "mixed",
-      "published": "2026-12-30T07:01:21+00:00",
-      "published_ts": 1798614081.0,
+      "published": "2026-12-31T11:52:14+00:00",
+      "published_ts": 1798717934.0,
       "cves": [],
       "sectors": [
-        "Energy Resources & Industrials"
+        "Government & Public Services",
+        "Technology, Media & Telecom"
       ],
       "regions": [
-        "Global"
+        "Global",
+        "North America"
       ],
-      "products": [],
+      "products": [
+        "VMware vCenter"
+      ],
       "actively_exploited": true,
       "cvss": null,
-      "priority_score": 55,
+      "priority_score": 60,
+      "priority_label": "High",
+      "related_sources": []
+    },
+    {
+      "id": "c8270513a2b2a1e3",
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "source": "SecurityWeek",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-31T10:47:21+00:00",
+      "published_ts": 1798714041.0,
+      "cves": [],
+      "sectors": [
+        "Energy Resources & Industrials",
+        "Technology, Media & Telecom"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [
+        "Linux"
+      ],
+      "actively_exploited": true,
+      "cvss": null,
+      "priority_score": 50,
       "priority_label": "High",
       "related_sources": []
     },
@@ -439,28 +486,6 @@
       "related_sources": []
     },
     {
-      "id": "bdfe81956ab29406",
-      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
-      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-30T08:22:42+00:00",
-      "published_ts": 1798618962.0,
-      "cves": [],
-      "sectors": [],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [],
-      "actively_exploited": true,
-      "cvss": null,
-      "priority_score": 40,
-      "priority_label": "Medium",
-      "related_sources": []
-    },
-    {
       "id": "dc62d103c8aa1cb3",
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
@@ -481,6 +506,28 @@
       "actively_exploited": true,
       "cvss": null,
       "priority_score": 40,
+      "priority_label": "Medium",
+      "related_sources": []
+    },
+    {
+      "id": "bdfe81956ab29406",
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-30T08:22:42+00:00",
+      "published_ts": 1798618962.0,
+      "cves": [],
+      "sectors": [],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [],
+      "actively_exploited": true,
+      "cvss": null,
+      "priority_score": 35,
       "priority_label": "Medium",
       "related_sources": []
     },
@@ -516,52 +563,6 @@
       ]
     },
     {
-      "id": "154fba6a52447246",
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-      "source": "SecurityWeek",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-29T13:00:19+00:00",
-      "published_ts": 1798549219.0,
-      "cves": [],
-      "sectors": [],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [
-        "GitHub"
-      ],
-      "actively_exploited": true,
-      "cvss": null,
-      "priority_score": 35,
-      "priority_label": "Medium",
-      "related_sources": []
-    },
-    {
-      "id": "c2a0bc4270608a1b",
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-      "source": "SecurityWeek",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-29T10:25:43+00:00",
-      "published_ts": 1798539943.0,
-      "cves": [],
-      "sectors": [],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [],
-      "actively_exploited": true,
-      "cvss": null,
-      "priority_score": 35,
-      "priority_label": "Medium",
-      "related_sources": []
-    },
-    {
       "id": "d010c28916acba73",
       "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
       "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
@@ -584,29 +585,25 @@
       "related_sources": []
     },
     {
-      "id": "706e42398d69cbfe",
-      "title": "RBI Directs Indian Banks to Test Defenses Against Cyberattacks and Financial Fraud",
-      "summary": "The Reserve Bank of India has directed banks to simulate more than two dozen cyberattack and financial fraud scenarios to assess how well they can protect customer data, funds and critical payment services. Reuters reported on December 30 that the central bank issued a confidential written advisory the previous week, citing three people familiar with [&#8230;] The post RBI Directs Indian Banks to Test Defenses Against Cyberattacks and Financial Fraud appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/indian-banks-to-test-defenses-against-cyberattacks/",
+      "id": "3c629e517bdd8001",
+      "title": "DisnyLoggerr Advertises VPN, RDP and Domain Admin Access Alongside 996 C2 Sessions",
+      "summary": "A newly created BreachForums account, DisnyLoggerr, is marketing corporate network access and a command-and-control panel. The account was created on December 24, 2026, and quickly posted listings tied to schools, healthcare providers, manufacturers, telecom firms, and logistics companies. The actor also runs a Telegram channel, InfraMarket &#124; Corporate Gateways, which usually carries listings before the [&#8230;] The post DisnyLoggerr Advertises VPN, RDP and Domain Admin Access Alongside 996 C2 Sessions appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/disnyloggerr-access-sale/",
       "source": "GBHackers",
       "source_trust": 3,
       "category": "mixed",
-      "published": "2026-12-30T11:54:09+00:00",
-      "published_ts": 1798631649.0,
+      "published": "2026-12-31T12:29:49+00:00",
+      "published_ts": 1798720189.0,
       "cves": [],
       "sectors": [
         "Energy Resources & Industrials",
-        "Financial Services",
-        "Government & Public Services"
+        "Life Sciences & Health Care",
+        "Technology, Media & Telecom"
       ],
       "regions": [
-        "Asia-Pacific",
-        "Europe",
         "Global"
       ],
-      "products": [
-        "iOS"
-      ],
+      "products": [],
       "actively_exploited": false,
       "cvss": null,
       "priority_score": 30,
@@ -614,15 +611,15 @@
       "related_sources": []
     },
     {
-      "id": "f4c1fc8c2dc9980d",
-      "title": "Fortinet Uncovers Malicious Chrome and Edge Extensions That Steal Banking Credentials and OTPs",
-      "summary": "FortiGuard Labs has documented a multistage campaign that installs a malicious browser extension and a remote-access module. Together they steal banking credentials, cookies and one-time passwords (OTPs), mainly from Brazilian targets. The attackers pose as Microsoft components throughout the chain. Fortinet Uncovers Malicious Chrome and Edge Extensions The attack starts with heavily obfuscated JScript files [&#8230;] The post Fortinet Uncovers Malicious Chrome and Edge Extensions That Steal Banking Credentials and OTPs appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/malicious-browser-extensions-3/",
+      "id": "61d04cd88ddc513d",
+      "title": "Hackers Use Google Ads to Deliver iPhone Exploit Kits Through Fake Streaming Sites",
+      "summary": "A financially motivated operator is using Google display ads to push iPhone exploit kits through fake streaming sites. The kits install a data stealer that iVerify tracks as P7. On December 29, 2026, iVerify said thousands of infected iPhones in more than 90 countries and territories were sending stolen data to the operator&#8217;s servers. The [&#8230;] The post Hackers Use Google Ads to Deliver iPhone Exploit Kits Through Fake Streaming Sites appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/google-ads-abuse/",
       "source": "GBHackers",
       "source_trust": 3,
       "category": "mixed",
-      "published": "2026-12-30T10:54:23+00:00",
-      "published_ts": 1798628063.0,
+      "published": "2026-12-31T11:18:43+00:00",
+      "published_ts": 1798715923.0,
       "cves": [],
       "sectors": [
         "Energy Resources & Industrials",
@@ -631,13 +628,9 @@
       ],
       "regions": [
         "Global",
-        "Latin America"
+        "North America"
       ],
-      "products": [
-        "Chrome",
-        "Edge",
-        "Fortinet"
-      ],
+      "products": [],
       "actively_exploited": false,
       "cvss": null,
       "priority_score": 30,
@@ -645,15 +638,15 @@
       "related_sources": []
     },
     {
-      "id": "6f4084df281c8636",
-      "title": "Hackers Use Fake Chrome Updater to Steal Mac Passwords and Control Browsers Remotely",
-      "summary": "Jamf Threat Labs has uncovered RPG Stealer, a Developer ID-signed macOS infostealer and remote access tool that poses as a Google Chrome updater. It steals credentials and wallets, and it also gives operators hidden control of the victim&#8217;s browser sessions. Fake Chrome Updater Victims are told to paste a curl command into Terminal. The command [&#8230;] The post Hackers Use Fake Chrome Updater to Steal Mac Passwords and Control Browsers Remotely appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/fake-chrome-updater/",
+      "id": "e1394b652e7a6c45",
+      "title": "Google to Upgrade Android Network Security to Defend Against Quantum Computing Attacks",
+      "summary": "Google will upgrade Android’s network security to protect encrypted app traffic against future quantum computing attacks. The company announced the transition on December 29, with hybrid post-quantum key exchange scheduled to become the preferred option for TLS 1.3 on supported devices running Android 12 or later through January 2027. The changes will arrive automatically for [&#8230;] The post Google to Upgrade Android Network Security to Defend Against Quantum Computing Attacks appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/google-to-upgrade-android-network-security/",
       "source": "GBHackers",
       "source_trust": 3,
       "category": "mixed",
-      "published": "2026-12-30T13:37:58+00:00",
-      "published_ts": 1798637878.0,
+      "published": "2026-12-31T12:16:23+00:00",
+      "published_ts": 1798719383.0,
       "cves": [],
       "sectors": [
         "Energy Resources & Industrials",
@@ -663,8 +656,8 @@
         "Global"
       ],
       "products": [
-        "Chrome",
-        "macOS"
+        "Android",
+        "Exchange"
       ],
       "actively_exploited": false,
       "cvss": null,
@@ -673,52 +666,42 @@
       "related_sources": []
     },
     {
-      "id": "0401ebc7fa115498",
-      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability CVE-2026-160616 PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability CVE-2026-160618 PaperCut MF External Control of File Name or Path Vulnerability CVE-2026-160619 PaperCut MF Deserialization of Untrusted Data Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulner",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Alerts",
-      "source_trust": 5,
-      "category": "advisory",
-      "published": "2026-12-30T12:00:00+00:00",
-      "published_ts": 1798632000.0,
-      "cves": [
-        "CVE-2026-107101",
-        "CVE-2026-107105",
-        "CVE-2026-13403",
-        "CVE-2026-149566",
-        "CVE-2026-160616",
-        "CVE-2026-160618",
-        "CVE-2026-160619",
-        "CVE-2026-94182"
-      ],
-      "sectors": [
-        "Energy Resources & Industrials",
-        "Government & Public Services",
-        "Technology, Media & Telecom"
-      ],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [
-        "VMware vCenter"
-      ],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 25,
-      "priority_label": "Medium",
-      "related_sources": []
-    },
-    {
-      "id": "7dbefece208de54a",
-      "title": "Microsoft Warns iOS 27 Connectivity Assist Can Bypass Defender Web Protection",
-      "summary": "Microsoft has warned that websites blocked by Defender for Endpoint Web Protection can still open on iPhones running iOS 27 when Apple’s Connectivity Assist is enabled. The issue can leave phishing pages, malicious websites, and destinations blocked by company policy accessible even when Defender reports a block. The Microsoft 365 Message Center advisory, published December [&#8230;] The post Microsoft Warns iOS 27 Connectivity Assist Can Bypass Defender Web Protection appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/microsoft-warns-ios-27-connectivity-assist/",
+      "id": "c7a599b0a54e7627",
+      "title": "Crypto.com Customer Transaction Data at Risk Following ScyllaDB Cyberattack",
+      "summary": "Crypto.com said transaction data belonging to its Exchange customers may have been affected by a security incident at ScyllaDB, one of its third-party service providers. In a statement attributed to Crypto.com on X, the company said it had contacted all potentially affected customers and that customer funds were safe and had never been at risk. [&#8230;] The post Crypto.com Customer Transaction Data at Risk Following ScyllaDB Cyberattack appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/crypto-com-customer-transaction-data-at-risk/",
       "source": "GBHackers",
       "source_trust": 3,
       "category": "mixed",
-      "published": "2026-12-30T11:34:56+00:00",
-      "published_ts": 1798630496.0,
+      "published": "2026-12-31T12:02:54+00:00",
+      "published_ts": 1798718574.0,
+      "cves": [],
+      "sectors": [
+        "Energy Resources & Industrials",
+        "Government & Public Services"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "products": [
+        "Exchange"
+      ],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 25,
+      "priority_label": "Medium",
+      "related_sources": []
+    },
+    {
+      "id": "04961d4e9d72aa00",
+      "title": "WhatsApp Can Track Users’ Relationships Without Reading Their Encrypted Messages",
+      "summary": "WhatsApp for Mac can record when users add a contact, how often they open that person’s profile, and whether they let messages disappear unread, according to research published by Symbolic Software on December 30, 2026. The researchers found no break in end-to-end encryption. The privacy concern is separate from message contents. WhatsApp can generate analytics [&#8230;] The post WhatsApp Can Track Users&#8217; Relationships Without Reading Their Encrypted Messages appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/whatsapp-can-track-users-relationships/",
+      "source": "GBHackers",
+      "source_trust": 3,
+      "category": "mixed",
+      "published": "2026-12-31T10:32:38+00:00",
+      "published_ts": 1798713158.0,
       "cves": [],
       "sectors": [
         "Energy Resources & Industrials",
@@ -728,7 +711,7 @@
         "Global"
       ],
       "products": [
-        "iOS"
+        "SAP"
       ],
       "actively_exploited": false,
       "cvss": null,
@@ -737,33 +720,105 @@
       "related_sources": []
     },
     {
-      "id": "b0732acbfbfc5948",
-      "title": "Critical TP-Link Omada Controller Flaw Allows Unauthenticated Remote Code Execution",
-      "summary": "TP-Link disclosed six vulnerabilities in its Omada Controller on December 29, 2026, including a critical flaw that allows an unauthenticated attacker to execute arbitrary code on an affected controller. Tracked as CVE-2026-126502, the vulnerability received a CVSS v4.0 score of 9.3. The TP-Link security advisory lists fixes for Windows and Linux software deployments and for [&#8230;] The post Critical TP-Link Omada Controller Flaw Allows Unauthenticated Remote Code Execution appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/critical-tp-link-omada-controller-flaw/",
+      "id": "7dcaa555e173e03a",
+      "title": "Flashpoint Warns State-Backed Cyber Threats Could Disrupt Critical Infrastructure in 2027",
+      "summary": "Flashpoint&#8217;s 2026 year-end analysis finds that geopolitical conflict drove hacktivist and state-linked cyber activity throughout the year. The firm expects the same dynamics, with a greater risk to critical infrastructure, to continue in 2027. The findings are part of its 2026 in Review intelligence series, published December 23, 2026. Flashpoint saw no significant self-identified pro-China [&#8230;] The post Flashpoint Warns State-Backed Cyber Threats Could Disrupt Critical Infrastructure in 2027 appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/state-backed-cyber-threats/",
       "source": "GBHackers",
       "source_trust": 3,
       "category": "mixed",
-      "published": "2026-12-30T06:23:08+00:00",
-      "published_ts": 1798611788.0,
-      "cves": [
-        "CVE-2026-126502"
-      ],
+      "published": "2026-12-31T10:42:20+00:00",
+      "published_ts": 1798713740.0,
+      "cves": [],
       "sectors": [
-        "Energy Resources & Industrials",
+        "Energy Resources & Industrials"
+      ],
+      "regions": [
+        "Asia-Pacific",
+        "Global"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 20,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "a3dc1a9dccf1638b",
+      "title": "Cyberattack on IT Service Provider Hits Nearly 30 Italian Financial Firms",
+      "summary": "A cyberattack on Xchanging Italy, a shared IT services provider owned by DXC Technology, affected around 30 Italian financial firms, according to a person familiar with the incident. The intrusion occurred between late September and early October 2026, but affected firms only recently began telling customers that personal data had been stolen, Reuters reported on [&#8230;] The post Cyberattack on IT Service Provider Hits Nearly 30 Italian Financial Firms appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/cyberattack-on-italian-financial-firms/",
+      "source": "GBHackers",
+      "source_trust": 3,
+      "category": "mixed",
+      "published": "2026-12-31T10:11:19+00:00",
+      "published_ts": 1798711879.0,
+      "cves": [],
+      "sectors": [
+        "Financial Services"
+      ],
+      "regions": [
+        "Europe",
+        "Global"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 20,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "5461dab3384210fe",
+      "title": "Anthropic Confirms Failed Hacking Attempts Amid Google AI Security Breach",
+      "summary": "Anthropic CEO Dario Amodei confirmed that the company avoided being compromised in hacking attempts that occurred around the same time as a breach at Google. A person familiar with the matter told Reuters on December 30 that Anthropic detected and stopped the attempts and found no indication that anyone stole source code, customer or employee [&#8230;] The post Anthropic Confirms Failed Hacking Attempts Amid Google AI Security Breach appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/anthropic-confirms-failed-hacking-attempts/",
+      "source": "GBHackers",
+      "source_trust": 3,
+      "category": "mixed",
+      "published": "2026-12-31T09:54:04+00:00",
+      "published_ts": 1798710844.0,
+      "cves": [],
+      "sectors": [
         "Technology, Media & Telecom"
       ],
       "regions": [
+        "Europe",
+        "Global"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 20,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "2ce60dcc69cc9645",
+      "title": "AI Pull Request and Code-Fix Tools: The Top 10 for 2027",
+      "summary": "Security teams have a saying: nobody ever got breached by a finding, only by a finding that stayed open. The same holds for reliability bugs and stale dependencies. Organisations are rarely short of knowledge about what is wrong with their code. They are short of hours to put it right, and the queue grows every [&#8230;] The post AI Pull Request and Code-Fix Tools: The Top 10 for 2027 appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "url": "https://gbhackers.com/best-ai-pull-request-and-code-fix-tools-top-10/",
+      "source": "GBHackers",
+      "source_trust": 3,
+      "category": "mixed",
+      "published": "2026-12-31T07:30:33+00:00",
+      "published_ts": 1798702233.0,
+      "cves": [],
+      "sectors": [
+        "Energy Resources & Industrials"
+      ],
+      "regions": [
+        "Europe",
         "Global"
       ],
       "products": [
-        "Linux",
-        "Windows"
+        "Edge"
       ],
       "actively_exploited": false,
       "cvss": null,
-      "priority_score": 25,
-      "priority_label": "Medium",
+      "priority_score": 20,
+      "priority_label": "Low",
       "related_sources": []
     },
     {
@@ -818,69 +873,24 @@
       "related_sources": []
     },
     {
-      "id": "48a8d75c0a62019f",
-      "title": "Jio Payments Bank Suffers Cyberattack, Hackers Reportedly Steal ₹3.63 Crore",
-      "summary": "Jio Financial Services confirmed a cyberattack affecting a third-party system used by its wholly owned subsidiary, Jio Payments Bank. Media reports citing a police complaint said unidentified attackers moved approximately ₹3.63 crore through more than 100 unauthorized transfers in 17 minutes on December 19, 2026. The parent company confirmed the vendor incident in a December [&#8230;] The post Jio Payments Bank Suffers Cyberattack, Hackers Reportedly Steal ₹3.63 Crore appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/jio-payments-bank-suffers-cyberattack/",
-      "source": "GBHackers",
-      "source_trust": 3,
-      "category": "mixed",
-      "published": "2026-12-30T09:15:41+00:00",
-      "published_ts": 1798622141.0,
-      "cves": [],
-      "sectors": [
-        "Financial Services"
-      ],
-      "regions": [
-        "Global"
-      ],
-      "products": [],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 20,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "a9d43d9cd6e8a356",
-      "title": "Critical Laravel Livewire Vulnerability Enables Unauthenticated Remote Code Execution",
-      "summary": "Livewire maintainers have patched a critical vulnerability that could let unauthenticated attackers execute arbitrary PHP code on affected Laravel servers. The GitHub security advisory, published December 29, 2026, tracks the flaw as GHSA-cj62-77f8-5j8p. It affects versions 4.3.2 through 4.4.13 of the livewire/livewire Composer package. Version 4.4.14 contains the fix. The advisory lists no known CVE. [&#8230;] The post Critical Laravel Livewire Vulnerability Enables Unauthenticated Remote Code Execution appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/critical-laravel-livewire-vulnerability/",
-      "source": "GBHackers",
-      "source_trust": 3,
-      "category": "mixed",
-      "published": "2026-12-30T06:39:13+00:00",
-      "published_ts": 1798612753.0,
-      "cves": [],
-      "sectors": [
-        "Energy Resources & Industrials"
-      ],
-      "regions": [
-        "Global"
-      ],
-      "products": [
-        "GitHub"
-      ],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 20,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "de22ce80e982b8f8",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added three new vulnerabilities to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of&nbsp; KEV Catalog vuln",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "id": "0401ebc7fa115498",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability CVE-2026-160616 PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability CVE-2026-160618 PaperCut MF External Control of File Name or Path Vulnerability CVE-2026-160619 PaperCut MF Deserialization of Untrusted Data Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulner",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
       "source": "CISA Alerts",
       "source_trust": 5,
       "category": "advisory",
-      "published": "2026-12-28T12:00:00+00:00",
-      "published_ts": 1798459200.0,
+      "published": "2026-12-30T12:00:00+00:00",
+      "published_ts": 1798632000.0,
       "cves": [
-        "CVE-2026-139968",
-        "CVE-2026-152654",
-        "CVE-2026-155261"
+        "CVE-2026-107101",
+        "CVE-2026-107105",
+        "CVE-2026-13403",
+        "CVE-2026-149566",
+        "CVE-2026-160616",
+        "CVE-2026-160618",
+        "CVE-2026-160619",
+        "CVE-2026-94182"
       ],
       "sectors": [
         "Energy Resources & Industrials",
@@ -890,10 +900,90 @@
       "regions": [
         "Unspecified"
       ],
-      "products": [],
+      "products": [
+        "VMware vCenter"
+      ],
       "actively_exploited": false,
       "cvss": null,
       "priority_score": 20,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "cf0b634d1ff47f05",
+      "title": "European banks shut off online services as cyberattacks surge",
+      "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "source": "The Record",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-31T11:00:00+00:00",
+      "published_ts": 1798714800.0,
+      "cves": [],
+      "sectors": [
+        "Energy Resources & Industrials",
+        "Financial Services"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 15,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "b218f4bb4be985e8",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source": "The Hacker News",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-31T08:51:31+00:00",
+      "published_ts": 1798707091.0,
+      "cves": [],
+      "sectors": [
+        "Energy Resources & Industrials",
+        "Technology, Media & Telecom"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 15,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "219c8a00d8ff837d",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "source": "The Hacker News",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-31T08:34:19+00:00",
+      "published_ts": 1798706059.0,
+      "cves": [],
+      "sectors": [
+        "Energy Resources & Industrials",
+        "Technology, Media & Telecom"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [
+        "Android",
+        "Exchange"
+      ],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 15,
       "priority_label": "Low",
       "related_sources": []
     },
@@ -997,118 +1087,6 @@
       "related_sources": []
     },
     {
-      "id": "7b2743a80cfbca80",
-      "title": "Critical UniFi OS Vulnerability Lets Hackers Access Devices Without Authentication",
-      "summary": "Ubiquiti has disclosed a critical UniFi OS vulnerability that could let an attacker with network access bypass authentication and gain unauthorized access to an affected host device. Tracked as CVE-2026-162357, the session isolation flaw carries a CVSS v3.1 score of 9.0. Ubiquiti describes the issue in Security Advisory Bulletin 075, dated December 30, 2026, and [&#8230;] The post Critical UniFi OS Vulnerability Lets Hackers Access Devices Without Authentication appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "url": "https://gbhackers.com/critical-unifi-os-vulnerability/",
-      "source": "GBHackers",
-      "source_trust": 3,
-      "category": "mixed",
-      "published": "2026-12-30T14:29:35+00:00",
-      "published_ts": 1798640975.0,
-      "cves": [
-        "CVE-2026-162357"
-      ],
-      "sectors": [],
-      "regions": [
-        "Global"
-      ],
-      "products": [],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 15,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "37c05e7eba26d197",
-      "title": "Webinar: Why protecting passwords is no longer enough",
-      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-      "source": "BleepingComputer",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-30T13:10:18+00:00",
-      "published_ts": 1798636218.0,
-      "cves": [],
-      "sectors": [
-        "Energy Resources & Industrials",
-        "Technology, Media & Telecom"
-      ],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 15,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "8afee0f02b086840",
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "source": "The Hacker News",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-30T11:42:48+00:00",
-      "published_ts": 1798630968.0,
-      "cves": [],
-      "sectors": [
-        "Financial Services",
-        "Technology, Media & Telecom"
-      ],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [
-        "Chrome",
-        "macOS"
-      ],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 15,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "f3c41caa317ec6da",
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "source": "The Hacker News",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-29T12:46:39+00:00",
-      "published_ts": 1798548399.0,
-      "cves": [
-        "CVE-2026-157642"
-      ],
-      "sectors": [
-        "Energy Resources & Industrials"
-      ],
-      "regions": [
-        "Global"
-      ],
-      "products": [
-        "Linux"
-      ],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 15,
-      "priority_label": "Low",
-      "related_sources": [
-        {
-          "source": "GBHackers",
-          "url": "https://gbhackers.com/bunkerbuster-linux-kernel-flaw/",
-          "title": "BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services",
-          "published": "2026-12-30T11:42:41+00:00"
-        }
-      ]
-    },
-    {
       "id": "52469dd39dfd9572",
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and",
@@ -1139,6 +1117,84 @@
       "related_sources": []
     },
     {
+      "id": "122eac802671c963",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source": "The Hacker News",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-31T11:54:01+00:00",
+      "published_ts": 1798718041.0,
+      "cves": [],
+      "sectors": [
+        "Energy Resources & Industrials"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [
+        "GitHub",
+        "Office"
+      ],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 10,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "b892334243a23c91",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "source": "SecurityWeek",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-31T08:33:19+00:00",
+      "published_ts": 1798705999.0,
+      "cves": [],
+      "sectors": [
+        "Government & Public Services"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 10,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "b70eb8292ef523de",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "source": "BleepingComputer",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-31T08:15:23+00:00",
+      "published_ts": 1798704923.0,
+      "cves": [],
+      "sectors": [
+        "Energy Resources & Industrials"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [
+        "Linux",
+        "macOS"
+      ],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 10,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
       "id": "063ffc447c452deb",
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
       "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
@@ -1158,30 +1214,6 @@
       "products": [
         "Exchange"
       ],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 10,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "ea38af17512e93a2",
-      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
-      "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
-      "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
-      "source": "The Record",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-30T18:30:00+00:00",
-      "published_ts": 1798655400.0,
-      "cves": [],
-      "sectors": [
-        "Technology, Media & Telecom"
-      ],
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "products": [],
       "actively_exploited": false,
       "cvss": null,
       "priority_score": 10,
@@ -1241,96 +1273,19 @@
       "related_sources": []
     },
     {
-      "id": "7ca155eaf8e8ca41",
-      "title": "Slovakia confirms cyberattack on government systems",
-      "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
-      "url": "https://therecord.media/slovakia-cyberattack-government-office",
-      "source": "The Record",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-30T13:15:00+00:00",
-      "published_ts": 1798636500.0,
-      "cves": [],
-      "sectors": [
-        "Government & Public Services"
-      ],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [
-        "Office"
-      ],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 10,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "14342f08fca04ab9",
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "id": "37c05e7eba26d197",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
       "source": "BleepingComputer",
       "source_trust": 4,
       "category": "mixed",
-      "published": "2026-12-30T12:51:52+00:00",
-      "published_ts": 1798635112.0,
+      "published": "2026-12-30T13:10:18+00:00",
+      "published_ts": 1798636218.0,
       "cves": [],
       "sectors": [
-        "Energy Resources & Industrials"
-      ],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [
-        "Linux"
-      ],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 10,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "fd8dc609c5af49d3",
-      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-      "source": "BleepingComputer",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-30T09:16:32+00:00",
-      "published_ts": 1798622192.0,
-      "cves": [],
-      "sectors": [
-        "Financial Services"
-      ],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [
-        "Exchange"
-      ],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 10,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "7af0ddb19db4b8c6",
-      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
-      "source": "SecurityWeek",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-30T09:06:43+00:00",
-      "published_ts": 1798621603.0,
-      "cves": [],
-      "sectors": [
-        "Financial Services"
+        "Energy Resources & Industrials",
+        "Technology, Media & Telecom"
       ],
       "regions": [
         "Unspecified"
@@ -1343,95 +1298,27 @@
       "related_sources": []
     },
     {
-      "id": "176edf66bc1ad483",
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-      "source": "BleepingComputer",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-30T08:14:11+00:00",
-      "published_ts": 1798618451.0,
-      "cves": [],
-      "sectors": [
-        "Energy Resources & Industrials"
-      ],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [
-        "Linux"
-      ],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 10,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "21c210bd2487fd93",
-      "title": "Defend Against Agentic Offensive Frameworks with the Falcon Platform",
-      "summary": "",
-      "url": "https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/",
-      "source": "CrowdStrike Blog",
-      "source_trust": 5,
-      "category": "threat",
-      "published": "2026-12-30T08:00:00+00:00",
-      "published_ts": 1798617600.0,
-      "cves": [],
-      "sectors": [],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 10,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "616f6968dc6c2ad7",
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
-      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "id": "8afee0f02b086840",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
       "source": "The Hacker News",
       "source_trust": 4,
       "category": "mixed",
-      "published": "2026-12-30T07:57:59+00:00",
-      "published_ts": 1798617479.0,
+      "published": "2026-12-30T11:42:48+00:00",
+      "published_ts": 1798630968.0,
       "cves": [],
       "sectors": [
-        "Financial Services"
-      ],
-      "regions": [
-        "North America"
-      ],
-      "products": [],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 10,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "4fec6121e6fea07c",
-      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-      "source": "SecurityWeek",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-30T07:23:20+00:00",
-      "published_ts": 1798615400.0,
-      "cves": [],
-      "sectors": [
-        "Government & Public Services"
+        "Financial Services",
+        "Technology, Media & Telecom"
       ],
       "regions": [
         "Unspecified"
       ],
-      "products": [],
+      "products": [
+        "Chrome",
+        "macOS"
+      ],
       "actively_exploited": false,
       "cvss": null,
       "priority_score": 10,
@@ -1565,33 +1452,6 @@
       "related_sources": []
     },
     {
-      "id": "38e030a1a8c4200a",
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "source": "BleepingComputer",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-29T10:56:50+00:00",
-      "published_ts": 1798541810.0,
-      "cves": [],
-      "sectors": [
-        "Energy Resources & Industrials",
-        "Technology, Media & Telecom"
-      ],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [
-        "iOS"
-      ],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 10,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
       "id": "cec4ab26ea830cbe",
       "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
       "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
@@ -1653,6 +1513,50 @@
       "category": "mixed",
       "published": "2027-02-09T16:00:00+00:00",
       "published_ts": 1802188800.0,
+      "cves": [],
+      "sectors": [],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 5,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "f9f7036dfbca85f3",
+      "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+      "url": "https://therecord.media/spain-football-rfef-cyberattack",
+      "source": "The Record",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-31T13:15:00+00:00",
+      "published_ts": 1798722900.0,
+      "cves": [],
+      "sectors": [],
+      "regions": [
+        "Europe"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 5,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "25cf5292ab6a4933",
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "source": "SecurityWeek",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-31T10:11:07+00:00",
+      "published_ts": 1798711867.0,
       "cves": [],
       "sectors": [],
       "regions": [
@@ -1799,17 +1703,167 @@
       "related_sources": []
     },
     {
-      "id": "12248c3e358fba6d",
-      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
-      "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "id": "14342f08fca04ab9",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-30T12:51:52+00:00",
+      "published_ts": 1798635112.0,
+      "cves": [],
+      "sectors": [
+        "Energy Resources & Industrials"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [
+        "Linux"
+      ],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 5,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "fd8dc609c5af49d3",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "source": "BleepingComputer",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-30T09:16:32+00:00",
+      "published_ts": 1798622192.0,
+      "cves": [],
+      "sectors": [
+        "Financial Services"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [
+        "Exchange"
+      ],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 5,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "7af0ddb19db4b8c6",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
       "source": "SecurityWeek",
       "source_trust": 4,
       "category": "mixed",
-      "published": "2026-12-30T09:03:21+00:00",
-      "published_ts": 1798621401.0,
+      "published": "2026-12-30T09:06:43+00:00",
+      "published_ts": 1798621603.0,
+      "cves": [],
+      "sectors": [
+        "Financial Services"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 5,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "176edf66bc1ad483",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "source": "BleepingComputer",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-30T08:14:11+00:00",
+      "published_ts": 1798618451.0,
+      "cves": [],
+      "sectors": [
+        "Energy Resources & Industrials"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [
+        "Linux"
+      ],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 5,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "21c210bd2487fd93",
+      "title": "Defend Against Agentic Offensive Frameworks with the Falcon Platform",
+      "summary": "",
+      "url": "https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/",
+      "source": "CrowdStrike Blog",
+      "source_trust": 5,
+      "category": "threat",
+      "published": "2026-12-30T08:00:00+00:00",
+      "published_ts": 1798617600.0,
       "cves": [],
       "sectors": [],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 5,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "616f6968dc6c2ad7",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "source": "The Hacker News",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-30T07:57:59+00:00",
+      "published_ts": 1798617479.0,
+      "cves": [],
+      "sectors": [
+        "Financial Services"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 5,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "4fec6121e6fea07c",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "source": "SecurityWeek",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-30T07:23:20+00:00",
+      "published_ts": 1798615400.0,
+      "cves": [],
+      "sectors": [
+        "Government & Public Services"
+      ],
       "regions": [
         "Unspecified"
       ],
@@ -1958,6 +2012,34 @@
         "Unspecified"
       ],
       "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 5,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
+      "id": "f3c41caa317ec6da",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "source": "The Hacker News",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-29T12:46:39+00:00",
+      "published_ts": 1798548399.0,
+      "cves": [
+        "CVE-2026-157642"
+      ],
+      "sectors": [
+        "Energy Resources & Industrials"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [
+        "Linux"
+      ],
       "actively_exploited": false,
       "cvss": null,
       "priority_score": 5,
@@ -2137,6 +2219,28 @@
       "related_sources": []
     },
     {
+      "id": "12248c3e358fba6d",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "source": "SecurityWeek",
+      "source_trust": 4,
+      "category": "mixed",
+      "published": "2026-12-30T09:03:21+00:00",
+      "published_ts": 1798621401.0,
+      "cves": [],
+      "sectors": [],
+      "regions": [
+        "Unspecified"
+      ],
+      "products": [],
+      "actively_exploited": false,
+      "cvss": null,
+      "priority_score": 0,
+      "priority_label": "Low",
+      "related_sources": []
+    },
+    {
       "id": "edd2a01497bfbe39",
       "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
       "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
@@ -2184,28 +2288,6 @@
       "related_sources": []
     },
     {
-      "id": "968e0e82feaf7e0d",
-      "title": "CISO Conversations: James Blake, CISO of CISOs",
-      "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-      "source": "SecurityWeek",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-29T13:02:30+00:00",
-      "published_ts": 1798549350.0,
-      "cves": [],
-      "sectors": [],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 0,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
       "id": "c0561fab65888691",
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
       "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
@@ -2221,31 +2303,6 @@
         "Unspecified"
       ],
       "products": [],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 0,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "52289cb38df59922",
-      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-      "source": "SecurityWeek",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-29T10:50:00+00:00",
-      "published_ts": 1798541400.0,
-      "cves": [],
-      "sectors": [],
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "products": [
-        "Apache",
-        "Citrix"
-      ],
       "actively_exploited": false,
       "cvss": null,
       "priority_score": 0,
@@ -2405,53 +2462,6 @@
         "Unspecified"
       ],
       "products": [],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 0,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "c6b9acb9f11e1621",
-      "title": "What happens after infection? A look at common C2 communication methods",
-      "summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA.",
-      "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
-      "source": "Securelist (Kaspersky)",
-      "source_trust": 4,
-      "category": "threat",
-      "published": "2026-12-28T11:00:16+00:00",
-      "published_ts": 1798455616.0,
-      "cves": [],
-      "sectors": [],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [],
-      "actively_exploited": false,
-      "cvss": null,
-      "priority_score": 0,
-      "priority_label": "Low",
-      "related_sources": []
-    },
-    {
-      "id": "c059a1aaa227f6e1",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "source": "The Hacker News",
-      "source_trust": 4,
-      "category": "mixed",
-      "published": "2026-12-28T05:46:55+00:00",
-      "published_ts": 1798436815.0,
-      "cves": [],
-      "sectors": [],
-      "regions": [
-        "Unspecified"
-      ],
-      "products": [
-        "GitHub",
-        "Nginx"
-      ],
       "actively_exploited": false,
       "cvss": null,
       "priority_score": 0,
